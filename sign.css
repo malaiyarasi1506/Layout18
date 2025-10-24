@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+   font-weight: bold;
+
+}
+body {
+  background: black;
+}
+.container {
+  display: flex;
+  height: 500px;
+  width: 50%;
+  margin-top: 100px;
+  position: relative;
+  margin-left: 400px;
+}
+
+/* Logo */
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+}
+.logo img {
+  width: 120px;
+}
+
+/* Left Panel */
+.left-panel {
+  flex: 1;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.left-panel img {
+  width: 90%;
+  max-width: 500px;
+}
+
+/* Right Panel */
+.right-panel {
+  flex: 1;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.signup-form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-form h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.signup-form label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.signup-form input[type="text"],
+.signup-form input[type="email"],
+.signup-form input[type="password"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.terms {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+}
+.terms input {
+  margin-right: 10px;
+}
+
+.signup-form button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.confirmation-message {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+  display: none;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left-panel,
+  .right-panel {
+    flex: none;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .left-panel img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .logo {
+    top: 10px;
+    left: 10px;
+  }
+
+  .logo img {
+    width: 100px;
+  }
+}

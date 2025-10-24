@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+     <nav class="navbar">
+   
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#"> <div class="logo">
+      <img src="logo-removebg-preview (7).png" alt="Logo" />
+    </div></a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="#">About us</a></li>
+      <li><a href="contact.html">Contact us</a></li>
+      <li><a href="login.html">Login</a> / <a href="sign.html">Signup</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+  <div class="hero-section">
+       <div class="overlay"></div>
+    <div class="overlay-text">
+      <h1>Connecting Dreams</h1>
+      <p>Contact us Today!</p>
+    </div>
+  </div>
+   <section class="contact-section">
+    <div class="form-container">
+      <h2>Your Perfect Dreams Start with a Conversation!</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required />
+        <input type="tel" placeholder="Phone Number" required />
+        <input type="email" placeholder="Email Address" required />
+        <textarea placeholder="Enter Your message" rows="5" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div class="info-container">
+      <h2>Contact Information</h2>
+      <p><strong>Address:</strong> Magizh Builders, Ground Floor No.5, Bishop Wallers Avenue Mylapore, Chennai-600004, Tamilnadu</p>
+      <p><strong>Phone:</strong> +91 123 456 789</p>
+      <p><strong>Email:</strong> magizhbuilders@gmail.com</p>
+      <p><strong>Business Hours:</strong> Mon-Sat, 10:00 AM - 7:00 PM</p>
+
+      <div class="social-icons">
+        <h3>Connect with us</h3>
+        <div class="icons">
+          <span><img src="linkedin-icon-free-png-removebg-preview.png" alt="linked"></span>
+          <span><img src="insta-removebg-preview.png" alt="insta"></span>
+          <span><img src="face-removebg-preview.png" alt="face"></span>
+          <span><img src="youtupe-removebg-preview (1).png" alt="ut"></span>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <div class="logo-circle"><img src="logo-removebg-preview (7).png" alt="logo"></div>
+        <h2>Magizh Builders</h2>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>Pricing</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Add Properties</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Licence Agreement</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-column contact">
+          <h4>Contact</h4>
+          <p><i class="fa-solid fa-location-dot" style="color: white;"></i>39, Kodambakkam Road,<br>Ethiraj Nagar, West Mambalam,<br>Chennai - 600033, Tamilnadu, India.</p>
+          <p><i class="fa-solid fa-phone" style="color: white;"></i> +91 123 456 789</p>
+          <p><i class="fa-solid fa-envelope" style="color: white;"></i> Info@magizhbuilders.com</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+
+hamburger.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+});
+  </script>
+</body>
+</html>
